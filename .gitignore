@@ -1,0 +1,95 @@
+# =========================
+# Sistema
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+
+# =========================
+# Dependencias (Composer)
+# =========================
+/vendor/
+composer.lock
+
+# =========================
+# Archivos de entorno
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# Configuración local
+# =========================
+config.local.php
+config.dev.php
+config/test.php
+
+# =========================
+# Archivos temporales
+# =========================
+/tmp/
+/temp/
+/cache/
+/logs/
+
+# =========================
+# Uploads / archivos generados
+# =========================
+/uploads/
+/files/
+/storage/
+
+# =========================
+# Base de datos local
+# =========================
+*.sqlite
+*.db
+
+# =========================
+# Archivos IDE
+# =========================
+
+# VS Code
+.vscode/
+
+# PHPStorm / IntelliJ
+.idea/
+
+# NetBeans
+nbproject/private/
+
+# =========================
+# Testing
+# =========================
+/phpunit.xml
+/phpunit.xml.dist
+/.phpunit.result.cache
+
+# =========================
+# Coverage reports
+# =========================
+/coverage/
+/build/
+
+# =========================
+# Node
+# =========================
+/node_modules/
+npm-debug.log
+yarn-error.log
+
+# =========================
+# Archivos backup
+# =========================
+*.bak
+*.backup
+*.old
+*.tmp
+
+# =========================
+# Archivos sensibles
+# =========================
+*.key
+*.pem
+*.crt
